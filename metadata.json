@@ -1,0 +1,6 @@
+{
+  "name": "Missão História: Brasil Colonial",
+  "description": "Jogo educativo 2D top-down de exploração histórica sobre o Brasil Colonial (Séculos XVI–XIX) para o Ensino Fundamental & Médio (BNCC), com fontes históricas, personagens fictícios e Caderno do Explorador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

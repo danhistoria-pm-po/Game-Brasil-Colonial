@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "name": "Missão História: Brasil Colonial",
+  "short_name": "Brasil Colonial",
+  "description": "Jogo educativo 2D de exploração histórica sobre o Brasil Colonial (Séculos XVI–XIX) alinhado à BNCC, com 6 capítulos, 30 missões, fontes históricas, Baú das Medalhas e Desafio do Conto de Réis.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2c1e12",
+  "theme_color": "#5c3a1e",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

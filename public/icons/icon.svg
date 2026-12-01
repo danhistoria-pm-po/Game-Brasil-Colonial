@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Missão História: Brasil Colonial">
+  <defs>
+    <radialGradient id="parchment" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#fff6dc"/>
+      <stop offset="68%" stop-color="#f2dfb2"/>
+      <stop offset="100%" stop-color="#d7b676"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe28a"/>
+      <stop offset="48%" stop-color="#e5a92c"/>
+      <stop offset="100%" stop-color="#8c5a14"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c2616"/>
+      <stop offset="100%" stop-color="#22140a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Colonial Mahogany Background -->
+  <rect width="512" height="512" rx="96" fill="url(#wood)"/>
+  <rect x="20" y="20" width="472" height="472" rx="80" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.85"/>
+
+  <!-- Parchment Medallion -->
+  <circle cx="256" cy="256" r="196" fill="url(#parchment)" stroke="url(#gold)" stroke-width="14"/>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#8c5a14" stroke-width="3" stroke-dasharray="10 8" opacity="0.55"/>
+
+  <!-- Golden Compass Rose -->
+  <circle cx="240" cy="256" r="108" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <circle cx="240" cy="256" r="96" fill="none" stroke="#5c3a1e" stroke-width="3"/>
+
+  <!-- Secondary Compass Points -->
+  <g fill="#d69624" stroke="#3b220c" stroke-width="4" stroke-linejoin="round">
+    <polygon points="240,256 172,188 224,234"/>
+    <polygon points="240,256 308,188 256,234"/>
+    <polygon points="240,256 172,324 224,278"/>
+    <polygon points="240,256 308,324 256,278"/>
+  </g>
+
+  <!-- Cardinal Compass Points -->
+  <g stroke="#3b220c" stroke-width="5" stroke-linejoin="round">
+    <polygon points="240,104 264,236 240,256" fill="#f7cb56"/>
+    <polygon points="240,104 216,236 240,256" fill="#b87818"/>
+    <polygon points="240,408 264,276 240,256" fill="#b87818"/>
+    <polygon points="240,408 216,276 240,256" fill="#f7cb56"/>
+    <polygon points="100,256 220,234 240,256" fill="#f7cb56"/>
+    <polygon points="100,256 220,278 240,256" fill="#b87818"/>
+    <polygon points="384,256 260,234 240,256" fill="#b87818"/>
+    <polygon points="384,256 260,278 240,256" fill="#f7cb56"/>
+  </g>
+
+  <!-- Center Compass Hub -->
+  <circle cx="240" cy="256" r="22" fill="url(#gold)" stroke="#3b220c" stroke-width="5"/>
+
+  <!-- Stylized Portuguese Caravel -->
+  <g stroke="#2c190a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Masts -->
+    <line x1="296" y1="160" x2="296" y2="306"/>
+    <line x1="348" y1="204" x2="348" y2="306"/>
+    <!-- Pennant -->
+    <path d="M296,162 L330,170 L296,180 Z" fill="#e5a92c"/>
+    <!-- Main Sail -->
+    <path d="M254,224 Q304,218 344,208 Q326,252 332,294 Q292,282 256,292 Q248,258 254,224 Z" fill="#fff8e4"/>
+    <!-- Cross Emblem on Sail -->
+    <path d="M289,238 L301,238 M295,232 L295,244" stroke="#9e2a2b" stroke-width="4"/>
+    <!-- Fore Lateen Sail -->
+    <path d="M332,284 Q366,238 386,198 Q376,246 382,288 Z" fill="#f8ecd0"/>
+    <!-- Caravel Hull -->
+    <path d="M254,302 L386,292 L362,340 Q314,352 260,342 Z" fill="#6b3e1e"/>
+    <path d="M258,318 L374,312" stroke="#3c220f" stroke-width="4"/>
+  </g>
+</svg>
