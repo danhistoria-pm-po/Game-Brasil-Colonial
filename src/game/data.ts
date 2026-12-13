@@ -2057,7 +2057,7 @@ export const CHAPTERS: Record<ChapterId, ChapterConfig> = {
     achievements: ACHIEVEMENTS,
     obstacles: OBSTACLES,
     completionText:
-      'Parabéns, explorador(a)! Você investigou todos os 6 espaços da vila colonial, analisou fontes históricas e compreendeu as bases da economia açucareira, do Pacto Colonial, da escravidão, do poder local, do Padroado Régio e da resistência quilombola e indígena.',
+      'Parabéns, Jhow! Você investigou todos os 6 espaços da vila colonial, analisou fontes históricas e compreendeu as bases da economia açucareira, do Pacto Colonial, da escravidão, do poder local, do Padroado Régio e da resistência quilombola e indígena.',
     placeNoun: 'na Vila',
   },
   cap2: {
@@ -2075,7 +2075,7 @@ export const CHAPTERS: Record<ChapterId, ChapterConfig> = {
     achievements: EXPANSAO_ACHIEVEMENTS,
     obstacles: EXPANSAO_OBSTACLES,
     completionText:
-      'Parabéns, explorador(a)! Você desbravou todos os 6 pontos das fronteiras coloniais (1580–1750), analisou fontes sobre a União Ibérica, as Invasões Holandesas, o bandeirismo, as missões jesuíticas, a pecuária sertaneja, as Drogas do Sertão e o Tratado de Madri.',
+      'Parabéns, Jhow! Você desbravou todos os 6 pontos das fronteiras coloniais (1580–1750), analisou fontes sobre a União Ibérica, as Invasões Holandesas, o bandeirismo, as missões jesuíticas, a pecuária sertaneja, as Drogas do Sertão e o Tratado de Madri.',
     placeNoun: 'nas Fronteiras',
   },
   cap3: {
@@ -2093,7 +2093,7 @@ export const CHAPTERS: Record<ChapterId, ChapterConfig> = {
     achievements: CAP2_ACHIEVEMENTS,
     obstacles: CAP2_OBSTACLES,
     completionText:
-      'Parabéns, explorador(a)! Você percorreu todos os 6 locais do arraial minerador do século XVIII, interpretou fontes históricas das Minas Gerais e compreendeu a interiorização colonial, o fisco régio, as irmandades leigas e o Barroco Mineiro, a resistência escrava e os movimentos contestatórios.',
+      'Parabéns, Jhow! Você percorreu todos os 6 locais do arraial minerador do século XVIII, interpretou fontes históricas das Minas Gerais e compreendeu a interiorização colonial, o fisco régio, as irmandades leigas e o Barroco Mineiro, a resistência escrava e os movimentos contestatórios.',
     placeNoun: 'no Arraial',
   },
   cap4: {
@@ -2111,7 +2111,7 @@ export const CHAPTERS: Record<ChapterId, ChapterConfig> = {
     achievements: REVOLTAS_ACHIEVEMENTS,
     obstacles: REVOLTAS_OBSTACLES,
     completionText:
-      'Parabéns, explorador(a)! Você investigou todas as 6 revoltas coloniais de 1684 a 1798, distinguindo as contestações nativistas contra monopólios e tributos locais dos projetos emancipacionistas republicanos da Inconfidência Mineira e da Conjuração Baiana.',
+      'Parabéns, Jhow! Você investigou todas as 6 revoltas coloniais de 1684 a 1798, distinguindo as contestações nativistas contra monopólios e tributos locais dos projetos emancipacionistas republicanos da Inconfidência Mineira e da Conjuração Baiana.',
     placeNoun: 'nas Praças',
   },
   cap5: {
@@ -2129,7 +2129,7 @@ export const CHAPTERS: Record<ChapterId, ChapterConfig> = {
     achievements: CAP3_ACHIEVEMENTS,
     obstacles: CAP3_OBSTACLES,
     completionText:
-      'Parabéns, explorador(a)! Você percorreu todo o Rio de Janeiro joanino de 1808 a 1822, analisou os 6 documentos da Corte e compreendeu a Abertura dos Portos, o Reino Unido, a Real Biblioteca e a cultura elitizada, os debates na imprensa, a permanência da escravidão urbana e o caráter conservador da Independência.',
+      'Parabéns, Jhow! Você percorreu todo o Rio de Janeiro joanino de 1808 a 1822, analisou os 6 documentos da Corte e compreendeu a Abertura dos Portos, o Reino Unido, a Real Biblioteca e a cultura elitizada, os debates na imprensa, a permanência da escravidão urbana e o caráter conservador da Independência.',
     placeNoun: 'no Rio',
   },
 };

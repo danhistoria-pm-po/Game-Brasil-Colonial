@@ -375,7 +375,7 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#261d18]/92 border border-[#6b4626] text-[#f5dfb2] text-sm font-semibold hover:border-[#eab338] hover:text-[#fff6df] transition-colors cursor-pointer whitespace-nowrap shrink-0"
             >
               <BookOpen className="w-4 h-4 text-[#eab338]" />
-              <span>Caderno do Explorador</span>
+              <span>Caderno do Jhow</span>
             </button>
 
             <button

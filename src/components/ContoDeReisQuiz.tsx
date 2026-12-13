@@ -534,7 +534,7 @@ export const ContoDeReisQuiz: React.FC<ContoDeReisQuizProps> = ({
             {hintVisible && (
               <div className="animate-modal-enter rounded-xl border border-[#9c6b27]/70 bg-[#fff6dc]/95 p-3.5 sm:p-4 mb-5 text-sm leading-relaxed text-[#33200c]">
                 <div className="text-xs font-bold text-[#6e4616] tracking-wide mb-1">
-                  💡 Consulta ao Caderno do Explorador
+                  💡 Consulta ao Caderno do Jhow
                 </div>
                 <p className="m-0">{currentQuestion.dica}</p>
               </div>

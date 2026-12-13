@@ -159,7 +159,7 @@ export const GameHud: React.FC<GameHudProps> = ({
               className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-xl bg-[#1f4e37]/95 border-2 border-[#468263] text-[#fff7e2] text-xs sm:text-sm font-bold shadow-[0_6px_18px_rgba(0,0,0,0.45)] hover:bg-[#276045] transition-colors cursor-pointer whitespace-nowrap shrink-0"
             >
               <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#f5c857] shrink-0" />
-              <span className="hidden sm:inline">Caderno do Explorador</span>
+              <span className="hidden sm:inline">Caderno do Jhow</span>
               <span className="sm:hidden">Caderno</span>
               <span className="font-[var(--font-mono)] tabular-nums text-[#f5c857]">
                 {saveState.collectedDocs.length}/{missions.length}

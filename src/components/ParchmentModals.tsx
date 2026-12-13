@@ -479,7 +479,7 @@ const ChallengeContent: React.FC<{
           <p className="m-0">{mission.successFeedback}</p>
           {solvedResult && (
             <p className="mt-2 mb-0 text-xs font-bold text-[#1f5138]">
-              Conceito, fonte histórica e selo de +{solvedResult.earnedPoints} pts registrados no Caderno do Explorador.
+              Conceito, fonte histórica e selo de +{solvedResult.earnedPoints} pts registrados no Caderno do Jhow.
             </p>
           )}
         </div>
@@ -566,7 +566,7 @@ const NotebookContent: React.FC<{
       <div className="flex items-start justify-between gap-3 border-b border-[#5c3a21]/25 pb-3.5 mb-5">
         <div className="min-w-0">
           <h2 className="font-[var(--font-display)] text-xl sm:text-2xl font-bold text-[#221506] leading-tight text-balance">
-            Caderno do Explorador
+            Caderno do Jhow
           </h2>
           <p className="mt-1 text-xs sm:text-sm font-semibold text-[#1f5138]">
             {isCap6Tab
@@ -1667,7 +1667,7 @@ const SupportContent: React.FC<{ onClose: () => void }> = ({ onClose }) => {
         </h3>
         <ul className="list-disc pl-5 space-y-1.5 m-0">
           <li>Compartilhe este jogo com outros estudantes e professores de História;</li>
-          <li>Utilize os documentos coletados nos Capítulos 1 a 5 no <em>Caderno do Explorador</em> para debates sobre fontes primárias;</li>
+          <li>Utilize os documentos coletados nos Capítulos 1 a 5 no <em>Caderno do Jhow</em> para debates sobre fontes primárias;</li>
           <li>Compare em aula as permanências e rupturas entre a vila açucareira, as fronteiras coloniais, o arraial minerador, as revoltas de 1684–1798 e o Rio de Janeiro joanino de 1808–1822.</li>
         </ul>
       </div>
@@ -1735,7 +1735,7 @@ const PauseContent: React.FC<{
             className="inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl border border-[#5c3a21]/45 bg-[#fff9ea]/75 text-[#241608] text-sm font-semibold hover:bg-[#ffffff] cursor-pointer"
           >
             <BookOpen className="w-4 h-4 text-[#1f5138]" />
-            <span>Caderno do Explorador</span>
+            <span>Caderno do Jhow</span>
           </button>
 
           <button
