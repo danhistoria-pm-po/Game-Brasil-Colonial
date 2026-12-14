@@ -12,6 +12,8 @@ import {
   clearChapterSaveState,
   loadAllChaptersSave,
   loadQuizSaveState,
+  loadTeacherMode,
+  saveTeacherMode,
   persistChapterSaveState,
   persistQuizSaveState,
   resetQuizAnsweredArchive,
@@ -42,6 +44,7 @@ export function App() {
   const [modal, setModal] = useState<ModalType>(null);
   const [nearbyMissionId, setNearbyMissionId] = useState<MissionId | null>(null);
   const [muted, setMuted] = useState<boolean>(() => soundFX.isMuted());
+  const [teacherMode, setTeacherMode] = useState<boolean>(() => loadTeacherMode());
   const [toasts, setToasts] = useState<AchievementId[]>([]);
   const [showTouchControls, setShowTouchControls] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
@@ -182,8 +185,18 @@ export function App() {
     setActiveChapter(chapter);
   }, []);
 
+  const handleToggleTeacherMode = useCallback(() => {
+    soundFX.playClick();
+    setTeacherMode((prev) => {
+      const next = !prev;
+      saveTeacherMode(next);
+      if (!next) setSelectedQuizOnTitle(false);
+      return next;
+    });
+  }, []);
+
   const handleSelectQuiz = useCallback(() => {
-    const unlocked = isChapter6Unlocked(computeGlobalProgress(allSavesRef.current));
+    const unlocked = isChapter6Unlocked(computeGlobalProgress(allSavesRef.current), loadTeacherMode());
     if (!unlocked) return;
     soundFX.playClick();
     setSelectedQuizOnTitle(true);
@@ -204,7 +217,7 @@ export function App() {
   }, []);
 
   const handleStartQuiz = useCallback(() => {
-    const unlocked = isChapter6Unlocked(computeGlobalProgress(allSavesRef.current));
+    const unlocked = isChapter6Unlocked(computeGlobalProgress(allSavesRef.current), loadTeacherMode());
     if (!unlocked) return;
     soundFX.playParchment();
     setSelectedQuizOnTitle(true);
@@ -464,6 +477,8 @@ export function App() {
           allSaves={allSaves}
           quizSave={quizSave}
           selectedQuiz={selectedQuizOnTitle}
+          teacherMode={teacherMode}
+          onToggleTeacherMode={handleToggleTeacherMode}
           muted={muted}
           onSelectChapter={handleSelectChapter}
           onSelectQuiz={handleSelectQuiz}

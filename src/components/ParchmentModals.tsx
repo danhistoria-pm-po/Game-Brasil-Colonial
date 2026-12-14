@@ -28,6 +28,7 @@ import {
   QUIZ_BANK,
   QUIZ_MEDALS,
 } from '../game/quizData';
+import { loadTeacherMode } from '../game/storage';
 import { shuffleOptions } from '../game/shuffleOptions';
 import type {
   AllChaptersSave,
@@ -556,7 +557,7 @@ const NotebookContent: React.FC<{
   const saveState = allSaves[explorationChapter];
   const globalProgress = computeGlobalProgress(allSaves);
   const medalsSummary = computeMedalsSummary(allSaves, quizSave);
-  const cap6Unlocked = isChapter6Unlocked(globalProgress);
+  const cap6Unlocked = isChapter6Unlocked(globalProgress, loadTeacherMode());
   const getEarnedPts = (missionId: MissionId): number =>
     saveState.missionScores[missionId] ??
     (saveState.firstTryWins.includes(missionId) ? 100 : 70);
@@ -797,7 +798,7 @@ const NotebookContent: React.FC<{
           <div className="flex flex-col gap-3 mb-5">
             {tab === 'conceitos'
               ? chapterCfg.missions.map((m) => {
-                  const unlocked = saveState.completedMissions.includes(m.id);
+                  const unlocked = loadTeacherMode() || saveState.completedMissions.includes(m.id);
                   const pts = unlocked ? getEarnedPts(m.id) : 0;
                   return (
                     <div
@@ -850,7 +851,7 @@ const NotebookContent: React.FC<{
                   );
                 })
               : chapterCfg.missions.map((m) => {
-                  const unlocked = saveState.collectedDocs.includes(m.id);
+                  const unlocked = loadTeacherMode() || saveState.collectedDocs.includes(m.id);
                   const pts = unlocked ? getEarnedPts(m.id) : 0;
                   return (
                     <div
@@ -933,7 +934,7 @@ const MedalsChestContent: React.FC<{
 }> = ({ allSaves, quizSave, fromNotebook, onBackToNotebook, onClose }) => {
   const medalsSummary = computeMedalsSummary(allSaves, quizSave);
   const globalProgress = computeGlobalProgress(allSaves);
-  const cap6Unlocked = isChapter6Unlocked(globalProgress);
+  const cap6Unlocked = isChapter6Unlocked(globalProgress, loadTeacherMode());
 
   return (
     <>
@@ -1186,7 +1187,7 @@ const CompletionContent: React.FC<{
   const maxScore = cfg.missions.length * 100;
   const globalProgress = computeGlobalProgress(allSaves);
   const accuracyBarWidth = Math.min(100, Math.max(0, globalProgress.accuracyPct));
-  const cap6Unlocked = isChapter6Unlocked(globalProgress);
+  const cap6Unlocked = isChapter6Unlocked(globalProgress, loadTeacherMode());
 
   return (
     <>

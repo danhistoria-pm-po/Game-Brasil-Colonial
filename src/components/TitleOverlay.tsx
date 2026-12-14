@@ -16,6 +16,8 @@ interface TitleOverlayProps {
   allSaves: AllChaptersSave;
   quizSave: QuizSaveState;
   selectedQuiz: boolean;
+  teacherMode: boolean;
+  onToggleTeacherMode: () => void;
   muted: boolean;
   onSelectChapter: (chapter: ChapterId) => void;
   onSelectQuiz: () => void;
@@ -62,6 +64,8 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
   allSaves,
   quizSave,
   selectedQuiz,
+  teacherMode,
+  onToggleTeacherMode,
   muted,
   onSelectChapter,
   onSelectQuiz,
@@ -78,7 +82,7 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
   const hasProgress = currentSave.completedMissions.length > 0 || currentSave.score > 0;
   const globalProgress = computeGlobalProgress(allSaves);
   const medalsSummary = computeMedalsSummary(allSaves, quizSave);
-  const cap6Unlocked = isChapter6Unlocked(globalProgress);
+  const cap6Unlocked = isChapter6Unlocked(globalProgress, teacherMode);
   const isQuizSelected = cap6Unlocked && selectedQuiz;
 
   useEffect(() => {
@@ -402,6 +406,21 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
             </button>
 
             <PWAInstallButton />
+
+            <button
+              type="button"
+              onClick={onToggleTeacherMode}
+              aria-pressed={teacherMode}
+              title={teacherMode ? 'Modo Professor ativo: Capítulo 6 liberado' : 'Ativar Modo Professor (libera o Capítulo 6 para uso em sala)'}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg border text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                teacherMode
+                  ? 'bg-[#eab338]/20 border-[#eab338] text-[#fce08b]'
+                  : 'bg-[#261d18]/92 border-[#6b4626] text-[#f5dfb2] hover:border-[#eab338] hover:text-[#fff6df]'
+              }`}
+            >
+              <span aria-hidden="true">🎓</span>
+              <span>{teacherMode ? 'Modo Professor: Ativo' : 'Modo Professor'}</span>
+            </button>
 
             <button
               type="button"

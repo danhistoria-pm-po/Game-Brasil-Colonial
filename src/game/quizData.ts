@@ -80,7 +80,11 @@ export function formatReisPrize(prize: number, compact = false): string {
   return `${thousands.toLocaleString('pt-BR')} mil réis`;
 }
 
-export function isChapter6Unlocked(globalProgress: GlobalProgressSummary): boolean {
+export function isChapter6Unlocked(
+  globalProgress: GlobalProgressSummary,
+  teacherMode = false
+): boolean {
+  if (teacherMode) return true;
   return (
     globalProgress.totalMissions >= 30 &&
     globalProgress.totalCompleted >= globalProgress.totalMissions &&

@@ -26,6 +26,7 @@ const LEGACY_MIGRATION_KEYS: Partial<Record<ChapterId, string>> = {
 };
 
 const MUTE_KEY = 'missao_historia_audio_muted_v1';
+const TEACHER_MODE_KEY = 'missao_historia_modo_professor_v1';
 const QUIZ_ANSWERED_KEY = 'quizAnsweredIds';
 const QUIZ_BEST_PRIZE_KEY = 'quizBestPrize';
 const QUIZ_MEDALS_KEY = 'missao_historia_cap6_quiz_medals_v1';
@@ -264,4 +265,20 @@ export function resetQuizAnsweredArchive(current: QuizSaveState): QuizSaveState 
   };
   persistQuizSaveState(next);
   return next;
+}
+
+export function loadTeacherMode(): boolean {
+  try {
+    return window.localStorage.getItem(TEACHER_MODE_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+export function saveTeacherMode(enabled: boolean): void {
+  try {
+    window.localStorage.setItem(TEACHER_MODE_KEY, enabled ? '1' : '0');
+  } catch {
+    // armazenamento indisponível: Modo Professor vale só nesta sessão
+  }
 }
