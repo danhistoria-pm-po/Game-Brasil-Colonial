@@ -166,6 +166,26 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
           </div>
         </div>
 
+        {/* Primary CTA logo abaixo do placar (visível sem rolar no celular) */}
+        <div className="mt-3 flex">
+          <button
+            type="button"
+            onClick={isQuizSelected ? onStartQuiz : onStart}
+            className="inline-flex items-center justify-center gap-2.5 px-7 py-3 sm:py-3.5 rounded-xl bg-gradient-to-b from-[#f8cf63] to-[#e4a626] text-[#221506] font-bold text-base sm:text-lg border-2 border-[#7b4f1b] shadow-[0_4px_0_#7b4f1b,0_12px_28px_rgba(0,0,0,0.5)] hover:brightness-105 active:translate-y-0.5 transition-transform cursor-pointer whitespace-nowrap"
+          >
+            <Play className="w-4 h-4 fill-current shrink-0" />
+            <span>
+              {isQuizSelected
+                ? quizSave.quizAnsweredIds.length > 0
+                  ? 'Jogar Nova Rodada · Capítulo 6'
+                  : 'Jogar Capítulo 6 · Conto de Réis'
+                : hasProgress
+                  ? `Continuar ${currentConfig.shortLabel}`
+                  : `Jogar ${currentConfig.shortLabel}`}
+            </span>
+          </button>
+        </div>
+
         {/* Chronological 6-Chapter Selector */}
         <div className="mt-3">
           <div className="text-xs font-semibold tracking-wide text-[#dec494] mb-2">
@@ -351,23 +371,6 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
 
         {/* Primary CTA + clean secondary links */}
         <div className="mt-4 flex flex-col items-start gap-3">
-          <button
-            type="button"
-            onClick={isQuizSelected ? onStartQuiz : onStart}
-            className="inline-flex items-center justify-center gap-2.5 px-7 py-3 sm:py-3.5 rounded-xl bg-gradient-to-b from-[#f8cf63] to-[#e4a626] text-[#221506] font-bold text-base sm:text-lg border-2 border-[#7b4f1b] shadow-[0_4px_0_#7b4f1b,0_12px_28px_rgba(0,0,0,0.5)] hover:brightness-105 active:translate-y-0.5 transition-transform cursor-pointer whitespace-nowrap"
-          >
-            <Play className="w-4 h-4 fill-current shrink-0" />
-            <span>
-              {isQuizSelected
-                ? quizSave.quizAnsweredIds.length > 0
-                  ? 'Jogar Nova Rodada · Capítulo 6'
-                  : 'Jogar Capítulo 6 · Conto de Réis'
-                : hasProgress
-                  ? `Continuar ${currentConfig.shortLabel}`
-                  : `Jogar ${currentConfig.shortLabel}`}
-            </span>
-          </button>
-
           <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
             <button
               type="button"
