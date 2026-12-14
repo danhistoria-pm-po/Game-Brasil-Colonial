@@ -25,7 +25,7 @@ export const PWAInstallButton: React.FC = () => {
     );
   }
 
-  if (isIOS) {
+  {
     return (
       <>
         <button
@@ -34,7 +34,7 @@ export const PWAInstallButton: React.FC = () => {
           className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#261d18]/92 border border-[#8d612a] text-[#f5dfb2] text-xs sm:text-sm font-semibold hover:border-[#eab338] hover:text-[#fff6df] transition-colors cursor-pointer whitespace-nowrap shrink-0"
         >
           <Download className="w-4 h-4 text-[#eab338] shrink-0" />
-          <span>Instalar no iOS</span>
+          <span>{isIOS ? 'Instalar no iOS' : 'Instalar App'}</span>
         </button>
 
         {showIOSGuide && (
@@ -51,7 +51,7 @@ export const PWAInstallButton: React.FC = () => {
             >
               <div className="flex items-start justify-between gap-2 mb-2.5">
                 <h3 className="font-[var(--font-display)] text-lg font-bold text-[#221506] m-0">
-                  Instalar no iPhone / iPad
+                  {isIOS ? 'Instalar no iPhone / iPad' : 'Instalar o app'}
                 </h3>
                 <button
                   type="button"
@@ -65,6 +65,7 @@ export const PWAInstallButton: React.FC = () => {
               <p className="text-sm leading-relaxed text-[#3b250e] mb-3">
                 Jogue <strong>Missão História: Brasil Colonial</strong> em tela cheia e mesmo sem internet:
               </p>
+              {isIOS ? (
               <ol className="text-sm leading-relaxed text-[#2b1a09] space-y-2 pl-5 mb-4">
                 <li>
                   Toque no botão{' '}
@@ -80,6 +81,19 @@ export const PWAInstallButton: React.FC = () => {
                   Toque em <strong>Adicionar</strong> para concluir a instalação.
                 </li>
               </ol>
+              ) : (
+              <ol className="text-sm leading-relaxed text-[#2b1a09] space-y-2 pl-5 mb-4">
+                <li>
+                  Toque no menu <strong>⋮</strong> do navegador (canto superior).
+                </li>
+                <li>
+                  Toque em <strong>Instalar app</strong> ou <strong>Adicionar à tela inicial</strong>.
+                </li>
+                <li>
+                  Confirme em <strong>Instalar</strong> para concluir a instalação.
+                </li>
+              </ol>
+              )}
               <button
                 type="button"
                 onClick={() => setShowIOSGuide(false)}
@@ -93,8 +107,6 @@ export const PWAInstallButton: React.FC = () => {
       </>
     );
   }
-
-  return null;
 };
 
 export const OfflineIndicator: React.FC = () => {
