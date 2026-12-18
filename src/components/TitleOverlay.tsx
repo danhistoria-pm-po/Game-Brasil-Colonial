@@ -441,6 +441,9 @@ export const TitleOverlay: React.FC<TitleOverlayProps> = ({
         <p className="text-[11px] sm:text-xs text-[#bfa477]/90 leading-relaxed max-w-4xl m-0">
           Nota histórica: Os personagens, diálogos e ilustrações deste jogo são recriações fictícias com fins didáticos, inspiradas em fatos e fontes históricas (BNCC).
         </p>
+        <p className="text-[11px] sm:text-xs text-[#bfa477]/90 text-center m-0 pt-1">
+          Desenvolvido por Danny Bustamante, especialista em História do Brasil
+        </p>
       </footer>
     </div>
   );
